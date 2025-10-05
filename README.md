@@ -1,1 +1,2 @@
 Adrian Borrego
+borregoa@oregonstate.edu
